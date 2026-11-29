@@ -1,0 +1,1 @@
+this is code that was created when I study about OpenMP
